@@ -1,4 +1,5 @@
 # LEGACY AMERICAN
+WE WALK WITH GOD AND IN HIM WE TRUST
 
 Verified Community-Resources Data Infrastructure.
 
